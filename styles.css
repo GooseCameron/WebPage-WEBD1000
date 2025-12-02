@@ -1,0 +1,309 @@
+:root {
+  --primary-bg-color: #26A69A;
+  --primary-text-color: #DBA507;
+  --primary-alert-color: #8EC7D2;
+  --primary-accent-color: #67CC8E;
+  --primary-font-color: #000000;
+  --primary-alt-color: #8ec58ed2;
+  --primary-altfont-color: #000077;
+}
+/* Styles for small screens */
+
+@media (max-width: 1023px) {
+  body {
+    box-sizing: border-box;
+    font-size: 18px;
+    font-family: "Montserrat", sans-serif;
+    background-color: var(--primary-alt-color);
+  }
+  #lower-nav{
+
+  padding: 3%;
+  display: flex;
+  flex-direction: column;
+
+}
+  .container {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  p {
+    line-height: 1.5;
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 20px;
+    background-color: var(--primary-accent-color);
+    color: var(--primary-altfont-color);
+  }
+
+  .responsive-image {
+    max-width: 30%;
+    height: auto;
+    display: block;
+  }
+
+  #menu{
+    flex-direction: row;
+    font-family: "Apple Color Emoji", sans-serif;
+    font-size: 45px;
+    background-color: var(--primary-bg-color);
+    text-align: center;
+    color : var(--primary-text-color);
+    padding: 10px 0;
+
+
+  }
+}
+
+
+
+@media (min-width: 1024px) {
+  body {
+    box-sizing: border-box;
+    font-size: 18px;
+    font-family: "Montserrat", sans-serif;
+    background-color: var(--primary-accent-color);
+  }
+
+  .container {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  p {
+    line-height: 1.5;
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 20px;
+    background-color: var(--primary-accent-color);
+    color: var(--primary-font-color);
+  }
+
+  .responsive-image {
+    max-width: 30%;
+    height: auto;
+    display: block;
+  }
+  #menu{
+    font-family: "Apple Color Emoji", sans-serif;
+    font-size: 45px;
+    background-color: var(--primary-bg-color);
+    text-align: center;
+    color : var(--primary-text-color);
+
+
+  }
+
+  #lower-nav{
+
+    padding: 30px;
+    flex: auto;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 25px;
+
+  }
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: auto auto auto; /* Sets it to 3 columns one per "auto" */
+    gap: 10px;
+    background-color: var(--primary-bg-color);
+    padding: 10px;
+}
+
+.grid-item {
+    background-color: var(--primary-accent-color);
+    padding: 10px;
+    border: 1px solid var(--primary-text-color);
+    text-align: center;
+    border-radius: 5px;
+}
+
+/*
+body {
+    box-sizing: border-box;
+    font-size: 18px;
+    font-family: "Montserrat", sans-serif;
+    background-color: var(--primary-accent-color); */
+
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Fugaz One", sans-serif;
+    font-weight: 400;
+    background-color: var(--primary-bg-color);
+}
+
+
+
+
+
+
+/*p {
+    line-height: 1.5;
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 20px;
+    background-color: var(--primary-accent-color);
+    color : var(--primary-font-color);
+    
+
+
+
+
+}
+*/
+nav{
+    font-family: "Arial, sans-serif";
+    font-size: 30px;
+    color: var(--primary-alert-color);
+    background-color: var(--primary-text-color);
+    text-align: center;
+
+
+
+
+}
+
+/*
+#menu{
+    flex-direction: row;
+    font-family: "Apple Color Emoji", sans-serif;
+    font-size: 45px;
+    background-color: var(--primary-bg-color);
+    text-align: center;
+    color : var(--primary-text-color);
+
+
+}
+
+*/
+
+
+#hero{ 
+    font-family: "Apple Color Emoji", sans-serif;
+    font-size: 55px;
+    background-color: var(--primary-bg-color);
+    text-align: center;
+    color : var(--primary-text-color);
+
+}
+
+
+#missionstatement{
+    font-family: "Apple Color Emoji", sans-serif;
+    font-size: 45px;
+    background-color: var(--primary-bg-color);
+    text-align: center;
+    color: var(--primary-text-color);
+
+
+
+}
+
+
+
+#skills{
+    font-family: "Apple Color Emoji", sans-serif;
+    font-size: 45px;
+    background-color: var(--primary-bg-color);
+    text-align: center;
+    color : var(--primary-text-color);
+
+
+
+}
+
+
+
+#contact{
+
+    font-family: "Apple Color Emoji", sans-serif;
+    font-size: 45px;
+    background-color: var(--primary-bg-color);
+    text-align: center;
+    color : var(--primary-text-color);
+
+
+}
+
+
+#resume{
+
+    font-family: "Apple Color Emoji", sans-serif;
+    font-size: 45px;
+    background-color: var(--primary-bg-color);
+    text-align: center;
+    color : var(--primary-text-color);
+
+
+}
+
+
+
+#footer{
+
+    font-family: "Apple Color Emoji", sans-serif;
+    font-size: 45px;
+    background-color: var(--primary-bg-color);
+    text-align: center;
+    color : var(--primary-text-color);
+
+
+}
+
+.button-link{
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 30px;
+    background-color: var(--primary-accent-color);
+    color: var(--primary-altfont-color)
+
+}
+
+#footer p{
+    font-family: "Apple Color Emoji", sans-serif;
+    font-size: 25px;
+    background-color: var(--primary-bg-color);
+    flex: auto;
+    padding: 30px;
+}
+
+
+@keyframes lzrdance {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(10deg); }
+  50% { transform: rotate(-10deg); }
+  75% { transform: rotate(10deg); }
+  100% { transform: rotate(0deg); }
+}
+div.lzrdance {
+
+  background-color: transparent;
+  /*animation-name: lzrdance;
+  animation-duration: 4s;
+  animation-iteration-count: infinite; */
+}
+#myButton {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: var(--primary-bg-color);
+  color: var(--primary-text-color);
+  font-size: 24px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 20px;
+}
+#danceTrigger:checked + .lzrdance {
+  animation: lzrdance 2s ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+/*https://www.w3schools.com/css/css3_animations.asp */
+/*https://www.youtube.com/watch?v=UD8IJ5Qb9Tc */
